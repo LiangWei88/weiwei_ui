@@ -1,0 +1,24 @@
+{
+  "name": "@weiwei/ui",
+  "version": "1.0.0",
+  "description": "Common UI components library for HarmonyOS application.",
+  "main": "Index.ets",
+  "author": "Weiwei",
+  "license": "Apache-2.0",
+  "keywords": [
+    "HarmonyOS",
+    "UI",
+    "Components",
+    "Chart",
+    "Dialog"
+  ],
+  "tags": [
+    "UI",
+    "OpenHarmony"
+  ],
+  "homepage": "",
+  "repository": "",
+  "dependencies": {
+    "@weiwei/utils": "1.0.0"
+  }
+}

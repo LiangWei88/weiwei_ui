@@ -1,0 +1,80 @@
+{
+  "string": [
+    {
+      "name": "page_show",
+      "value": "page from package"
+    },
+    {
+      "name": "toast_export_preview_ready",
+      "value": "已生成导出数据，请下载文件或复制备份"
+    },
+    {
+      "name": "toast_import_failed",
+      "value": "导入失败：数据格式错误"
+    },
+    {
+      "name": "toast_read_success_pending_import",
+      "value": "读取成功，请点击“导入数据”应用到系统"
+    },
+    {
+      "name": "toast_no_export_data",
+      "value": "暂无导出数据"
+    },
+    {
+      "name": "toast_export_failed",
+      "value": "导出失败：请重试"
+    },
+    {
+      "name": "toast_export_file_success_fmt",
+      "value": "数据导出成功：%s"
+    },
+    {
+      "name": "backup_title_export",
+      "value": "导出数据"
+    },
+    {
+      "name": "btn_export",
+      "value": "生成数据"
+    },
+    {
+      "name": "btn_copy",
+      "value": "复制到剪贴板"
+    },
+    {
+      "name": "toast_copy_success",
+      "value": "已复制到剪贴板"
+    },
+    {
+      "name": "btn_download_file",
+      "value": "下载文件"
+    },
+    {
+      "name": "btn_clear",
+      "value": "清空"
+    },
+    {
+      "name": "label_json_preview",
+      "value": "JSON预览"
+    },
+    {
+      "name": "backup_title_import",
+      "value": "导入数据"
+    },
+    {
+      "name": "hint_paste_json",
+      "value": "在此粘贴导出JSON"
+    },
+    {
+      "name": "btn_upload_file",
+      "value": "读取文件"
+    },
+    {
+      "name": "btn_import",
+      "value": "导入数据"
+    },
+    {
+      "name": "toast_import_success",
+      "value": "数据导入成功"
+    }
+  ]
+}
